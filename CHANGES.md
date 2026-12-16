@@ -15,3 +15,9 @@
 - README.md redesigned beautifully: centered hero, meta-style shields/badges (website, 18+ tools, no sign-up, privacy, HD free, languages, mobile), features table, 18 tools tables with "what it does" + deep links, How It Works, Languages table, Popular Searches + Keywords section, social badges + links, Hashtags section, developer section with badges (Md Jahirul Islam, jahirulofficial.me, Cloud Tech Digital, +971 56 720 6899).
 - No source code, credentials, personal email, Al Shamrat or Muse branding added.
 - Updated README.md + CHANGES.md uploaded to Drive folder 1dUs7J4PwTalSfqoDrwU6Le8kTBE741Du. GitHub push pending repo creation (separate task).
+
+## v1.2 — 2026-12-16 (screenshots embedded, Jahirul Sir request)
+- README Screenshots section now embeds 4 screenshots directly: screenshots/01-homepage.png, screenshots/06-merge-pdf.png, screenshots/08-background-remover.png, screenshots/02-speed-test.png.
+- Verified gap before fix: repo had only README.md + CHANGES.md, no screenshots/ folder, no repo topics/homepage field shown.
+- GitHub connector push is UTF-8 text only (binary PNG rejected), and connector has no repo homepage/topics tool — PNG upload to screenshots/ and homepage (https://cloudtoolhub.com) + topics (free-online-tools, pdf-tools, merge-pdf, background-remover, image-compressor, qr-code-generator, word-counter, speed-test, online-tools) must be done via github.com browser (saved login).
+- Drive-first: updated README.md + CHANGES.md uploaded to Drive folder 1dUs7J4PwTalSfqoDrwU6Le8kTBE741Du before GitHub text push.

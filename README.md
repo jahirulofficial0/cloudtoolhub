@@ -118,7 +118,17 @@ Built for **Bangladesh, India and Gulf users**, mobile-first, in five languages:
 
 ## 📸 Screenshots
 
-Homepage, Merge PDF, Background Remover HD and Internet Speed Test screenshots are in the [`screenshots/`](screenshots/) folder of the project package.
+### 🏠 Homepage — 18 Free Tools, No Sign-up
+![CloudToolHub Homepage](screenshots/01-homepage.png)
+
+### 📄 Merge PDF Online Free
+![Merge PDF](screenshots/06-merge-pdf.png)
+
+### 🖼️ Background Remover HD Free
+![Background Remover HD](screenshots/08-background-remover.png)
+
+### ⚡ Internet Speed Test
+![Internet Speed Test](screenshots/02-speed-test.png)
 
 ---
 
